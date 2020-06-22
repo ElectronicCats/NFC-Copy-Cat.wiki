@@ -1,4 +1,4 @@
-Once you have installed the arduino core, you have available[examples by Salavador Mendoza](https://salmg.net/2020/04/13/nfc-copy-cat-magstripe-nfc/) and that he explains in his blog.
+Once you have installed the arduino core, you have available [examples by Salavador Mendoza](https://salmg.net/2020/04/13/nfc-copy-cat-magstripe-nfc/) and that he explains in his blog.
 
 All examples are found in this repository in the folder [Examples](https://github.com/ElectronicCats/NFC-Copy-Cat/tree/master/Examples)
 
